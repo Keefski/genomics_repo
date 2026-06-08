@@ -1,0 +1,76 @@
+# ---- Data: never commit the data itself, but keep the folder structure + provenance log ----
+data/**
+!data/
+!data/**/
+!data/README.md
+!data/**/.gitkeep
+
+# ---- Literature PDFs (large / copyright); keep the folder + the wiki, not the PDFs ----
+papers/pdfs/**
+!papers/pdfs/
+!papers/pdfs/.gitkeep
+
+# ---- Secrets ----
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+token.json
+
+# ---- Common genomics / large data file types (in case any land outside data/) ----
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.sam
+*.cram
+*.crai
+*.vcf
+*.vcf.gz
+*.bcf
+*.bed
+*.bigwig
+*.bw
+*.h5
+*.hdf5
+*.h5ad
+*.loom
+*.mtx
+*.rds
+*.RData
+*.npy
+*.npz
+*.parquet
+*.feather
+*.zarr/
+
+# ---- Generated results (regenerate from scripts; uncomment to version) ----
+results/figures/*
+!results/figures/.gitkeep
+# results/tables/  # tables are small — usually fine to commit
+
+# ---- Python / uv ----
+.venv/
+__pycache__/
+*.py[cod]
+.python-version.local
+.pytest_cache/
+.ipynb_checkpoints/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+*.egg-info/
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- Claude Code local overrides (keep shared settings.json, ignore local) ----
+.claude/settings.local.json

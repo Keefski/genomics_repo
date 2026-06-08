@@ -1,0 +1,16 @@
+# Normalize line endings so the repo behaves the same on macOS/Linux/Windows.
+* text=auto eol=lf
+
+# Treat notebooks as text but help diffs stay sane.
+*.ipynb text
+
+# Shell scripts must stay LF even on Windows checkouts.
+*.sh text eol=lf
+
+# Mark common binary/large types so git doesn't try to diff them
+# (these are gitignored anyway, but this is a safety net).
+*.bam binary
+*.h5ad binary
+*.parquet binary
+*.rds binary
+*.pdf binary
